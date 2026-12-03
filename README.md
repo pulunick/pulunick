@@ -1,4 +1,4 @@
-### 안녕하세요, 김진형입니다
+### Hi, i'm lunick backend developer
 
 디지털 치료제 회사에서 백엔드를 맡고 있습니다. 치료 앱 서버와 DB, 자체 호스팅 인프라를 다루고, 운영 웹은 화면까지 만듭니다. PostgreSQL 안에서 보내는 시간이 가장 깁니다.
 
@@ -15,7 +15,3 @@
 - [tantan_shop](https://github.com/pulunick/tantan_shop) — 가족 가게에 만들어 준 쇼핑몰 (SvelteKit)
 - [hcroi-simulator](https://github.com/pulunick/hcroi-simulator) — 인건비와 정원 시나리오를 돌려 보는 시뮬레이터 프로토타입
 - [recipe_book](https://github.com/pulunick/recipe_book) — 집에서 쓰는 레시피 앱 (Flutter)
-
-나머지는 대부분 공부하면서 남긴 연습 저장소입니다.
-
-프로필의 물범은 직접 만든 캐릭터입니다.
